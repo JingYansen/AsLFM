@@ -1,0 +1,23 @@
+name: aslfm
+
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+  - defaults
+
+dependencies:
+  - python=3.11
+
+  # PyTorch via Conda (no pip), CUDA 12.4 runtime
+  - pytorch=2.5.1
+  - pytorch-cuda=12.4
+
+  # Third-party dependencies used by the project
+  - numpy>=1.26,<3
+  - tifffile>=2024.8
+  - imagecodecs>=2024.6
+  - tqdm>=4.66
+  - tensorboard>=2.18
+  - setuptools
+  - wheel
