@@ -18,7 +18,7 @@ conda activate aslfm
 
 ## Pretrained checkpoints
 
-Checkpoint download:
+Download the pretrained checkpoints from [Zenodo](https://doi.org/10.5281/zenodo.24394983).
 
 After downloading the pretrained weights, place the `.pth` files in a local `checkpoint/` directory at the repository root. Use each checkpoint with its matching configuration.
 
@@ -52,7 +52,7 @@ The indices `u` and `v` select a zero-based angular view, and `t` selects a zero
 
 ## Data
 
-Dataset download:
+Download the AsLFM datasets from [Zenodo](https://doi.org/10.5281/zenodo.24394983).
 
 The training scripts look for TIFF stacks named `test_No*.tif` directly under `data_path` and sort them by their numeric identifiers. Keep the acquisition and angular-view settings from the matching figure configuration.
 
